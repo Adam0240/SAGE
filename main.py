@@ -60,9 +60,9 @@ class SageWindow(QWidget):
         # Balance the button's width to keep the title centered.
         header_layout.addSpacing(180)
 
-        title = QLabel("STEAM Artificial Guidance Expert")
+        title = QLabel("SAGE")
         title.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        title.setStyleSheet("color: white; font-size: 36px; font-weight: bold;")
+        title.setStyleSheet("color: blue; font-size: 100px; font-weight: bold;")
         header_layout.addWidget(title, stretch=1)
 
         # Display Student Mode by default.
